@@ -1,11 +1,11 @@
 # Test cases : 
 
-Test Case ID : 1
-Test Case Description : Open application
-Test Steps : 
-	Access application via localhost
-Test Data : -
-Expected Result : User sees login page
+> Test Case ID : 1
+> Test Case Description : Open application
+> Test Steps : 
+> 	Access application via localhost
+> Test Data : -
+> Expected Result : User sees login page
 #
 Test Case ID : 2
 Test Case Description : Login into account
