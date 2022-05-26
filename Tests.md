@@ -1,4 +1,4 @@
-# Test cases : 
+# Test cases
 
 * Test Case ID : 1
 * Test Case Description : Open application
